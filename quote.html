@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>APBPL Quotation Generator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #060a14; --card: #0f1624; --border: rgba(255,255,255,0.08);
+      --input-bg: rgba(255,255,255,0.05); --input-border: rgba(255,255,255,0.12);
+      --text: #f1f5f9; --muted: #94a3b8; --accent: #6366f1;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); padding: 20px; }
+    .container { max-width: 800px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+    h2 { margin-bottom: 20px; color: #fff; font-size: 24px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+    .full-width { grid-column: span 2; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    label { font-size: 13px; font-weight: 600; color: #cbd5e1; }
+    input, select {
+      background: var(--input-bg); border: 1px solid var(--input-border);
+      border-radius: 8px; color: #fff; padding: 10px; font-size: 14px;
+      outline: none;
+    }
+    input:focus, select:focus { border-color: var(--accent); }
+    .size-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+    button {
+      width: 100%; padding: 14px; background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: #fff; border: none; border-radius: 8px; font-weight: 600; font-size: 16px;
+      cursor: pointer; transition: opacity 0.2s;
+    }
+    button:hover { opacity: 0.9; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .spinner { display: inline-block; width: 16px; height: 16px; border: 2px solid #fff; border-top-color: transparent; border-radius: 50%; animation: spin 1s linear infinite; margin-right: 8px; vertical-align: middle; display: none; }
+    @keyframes spin { 100% { transform: rotate(360deg); } }
+    .loading .spinner { display: inline-block; }
+    .gemini-key { margin-bottom: 20px; padding: 12px; background: rgba(255,255,255,0.05); border: 1px dashed var(--accent); border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🏢 APBPL Quotation Generator</h2>
+    <div class="gemini-key field">
+      <label for="geminiKey">Gemini API Key (Required for AI Quote Generation):</label>
+      <input type="password" id="geminiKey" placeholder="Enter Gemini 2.5 Flash API Key here..." required />
+    </div>
+
+    <form id="quoteForm">
+      <div class="grid">
+        <div class="field">
+          <label>Client Name</label>
+          <input type="text" id="clientName" required />
+        </div>
+        <div class="field">
+          <label>Project Name</label>
+          <input type="text" id="projectName" required />
+        </div>
+        <div class="field">
+          <label>Location</label>
+          <input type="text" id="location" required />
+        </div>
+        <div class="field">
+          <label>Building Type</label>
+          <select id="buildingType">
+            <option value="warehouse">Warehouse</option>
+            <option value="shed">Shed</option>
+            <option value="industrial">Industrial</option>
+          </select>
+        </div>
+        <div class="field full-width">
+          <label>Building Size (Meters)</label>
+          <div class="size-grid">
+            <input type="number" id="length" placeholder="Length (L)" required />
+            <input type="number" id="width" placeholder="Width (W)" required />
+            <input type="number" id="height" placeholder="Height (H)" required />
+          </div>
+        </div>
+        <div class="field">
+          <label>Tonnage (MT)</label>
+          <input type="number" id="tonnage" step="0.01" required />
+        </div>
+        <div class="field">
+          <label>Mezzanine Area (SQM)</label>
+          <input type="number" id="mezzanineArea" value="0" />
+        </div>
+        <div class="field">
+          <label>Skylight % of Roof Area</label>
+          <input type="number" id="skylightPercent" value="0" />
+        </div>
+        <div class="field">
+          <label>Insulation Area (SQM)</label>
+          <input type="number" id="insulationArea" value="0" />
+        </div>
+        <div class="field">
+          <label>Louvers (SQM)</label>
+          <input type="number" id="louvers" value="0" />
+        </div>
+        <div class="field">
+          <label>Lifeline (RMT)</label>
+          <input type="number" id="lifeline" value="0" />
+        </div>
+        <div class="field">
+          <label>Crane Requirement</label>
+          <select id="craneReq">
+            <option value="no">No</option>
+            <option value="yes">Yes</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Scope</label>
+          <select id="scope">
+            <option value="Supply only">Supply only</option>
+            <option value="Supply + Erection">Supply + Erection</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" id="submitBtn">
+        <div class="spinner"></div>
+        <span id="btnText">Generate PDF Quotation via AI</span>
+      </button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('quoteForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const apiKey = document.getElementById('geminiKey').value.trim();
+      if (!apiKey) {
+        alert("Please enter a valid Gemini API Key.");
+        return;
+      }
+
+      const btn = document.getElementById('submitBtn');
+      btn.classList.add('loading');
+      btn.disabled = true;
+      document.getElementById('btnText').textContent = "Generating...";
+
+      const data = {
+        apiKey,
+        clientName: document.getElementById('clientName').value,
+        projectName: document.getElementById('projectName').value,
+        location: document.getElementById('location').value,
+        buildingType: document.getElementById('buildingType').value,
+        length: document.getElementById('length').value,
+        width: document.getElementById('width').value,
+        height: document.getElementById('height').value,
+        tonnage: document.getElementById('tonnage').value,
+        mezzanineArea: document.getElementById('mezzanineArea').value,
+        skylightPercent: document.getElementById('skylightPercent').value,
+        insulationArea: document.getElementById('insulationArea').value,
+        louvers: document.getElementById('louvers').value,
+        lifeline: document.getElementById('lifeline').value,
+        craneReq: document.getElementById('craneReq').value,
+        scope: document.getElementById('scope').value
+      };
+
+      try {
+        const response = await fetch('/api/generate-apbpl-quote', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data)
+        });
+
+        if (!response.ok) {
+          const err = await response.json();
+          throw new Error(err.error || 'Failed to generate quotation');
+        }
+
+        // Get PDF Blob
+        const blob = await response.blob();
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `Quotation_${data.clientName.replace(/\s+/g, '_')}.pdf`;
+        document.body.appendChild(a);
+        a.click();
+        window.URL.revokeObjectURL(url);
+        a.remove();
+      } catch (err) {
+        alert("Error: " + err.message);
+      } finally {
+        btn.classList.remove('loading');
+        btn.disabled = false;
+        document.getElementById('btnText').textContent = "Generate PDF Quotation via AI";
+      }
+    });
+  </script>
+</body>
+</html>

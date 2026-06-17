@@ -1,0 +1,722 @@
+
+4425520
+ARKOO PRE BUILD PVT. LTD.
+Sr. No-404(B), Gatha Mandir New
+Bypass Road 
+Dehugaon
+ Pune-412109
+00
+ARKOO PRE BUILD PVT. LTD.
+Sr. No-404(B), Gatha Mandir New
+Bypass Road 
+Dehugaon
+ Pune-412109
+Technical & Commercial Offer Document
+ PEB Building
+2200016637003000032080207060056600
+ Project: Cold Storage
+    Client:  
+Delfrost
+ APBPL/PEB/EQ- 1802 R1
+ Date: 4th March’ 2026
+ The Offer Document consists of Three Parts –
+ Part.1. Technical Details (measurement, Specifications, 
+ IS Codes, Load Criteria & Other details).
+ Part .2. Offered Price, Taxation and Payment Terms.
+ Part .3. Covers General Terms & Conditions.
+Dear sir,
+            With Reference to Your Enquiry, we at APBPL Are Pleased to Submit Our Offer for The Supply and Erection of Pre-Engineered Building.
+Arkoo
+ Pre Build Pvt. Ltd.’s proposal is with the building layout, overall dimensions and design loads given in your enquiry.
+Our scope of work covers the design, fabrication, supply and erection of materials in accordance with the enclosed standards and specifications of M/s. 
+Arkoo
+ Build Pvt. Ltd. Metal Building system, unless otherwise stated.
+This proposal is indexed for easy reference and includes scope of supply, building description and design loads/criteria, standard product and specifications of M/s. Arkoo Pre Build PVT.LTD. Metal building system, unless otherwise stated.
+This proposal is indexed for easy reference and includes scope of supply, building description and design load /criteria, standard product specification and standard condition of sale.
+I assure you of our best attention and services and look forward to your favorable response at the earliest.
+Thanks & Warm Regards,
+Mr. Sukanta Ghosh 
+(Director-Sales)
+Call +918600022431
+Email: info@arkooprebuild.com 
+                          PART -1-Technical Documents
+Sr. No.
+Items
+Description
+1
+Building Type 
+MS-1
+2
+Width(m) (O/O)
+29.3 m  
+3
+Length(m) (O/O)
+81.5 m 
+4
+Clear height from FFL (m)
+12 m from FFL
+5
+Width Module 
+1@5.7m+1@17.25m+1@5.7m
+6
+Bay Spacing 
+Side wall bay spacing- 1@5.65m+2@5.60m8@6.9m1@4.5m+1@4.45m
+End wall bay spacing–1@7.1m+1@4.35m+2@5.75m+1@5.7m
+7
+Roof panel
+0.5 mm Hi Rib Bare Galvalume
+8
+Wall panel
+0.5 mm TCT Hi rib-Colour Coated.
+9
+Flashing & accessories
+0.5 TCT, AZ 150, 
+550MPA ,
+ PPGL.
+10
+Future Expansion
+Side wall – Non Expandable
+End wall – Non Expandable
+11
+Slope
+01:10
+12
+Accessories
+All Building Standard Accessories considered as per APBPL Standard.
+13
+Type of bracing on roof and wall
+Cross bracings are considered on roof & walls.
+14
+Portal bracing
+Not Considered in Building but consider in mezzanine.
+15
+Centre Column Spacing
+As per Drawing.
+16
+Jack Beam
+Not Considered 
+17
+Canopy
+3 
+Nos
+ 2.5 m wide Canopy is considered with soffit as shown in drawing.
+18
+Frame Openings
+6 No.s 5 x 4 m
+19
+Brick wall 
+Not Considered, Cladding Sheeting considered 
+upto
+ FFL level.
+20
+Ridge Ventilator
+Not Considered.
+21
+Roof monitor
+Not Considered.
+22
+Sky Light
+ Not Considered. 
+23
+Wall light 
+ Not Considered.
+24
+Valley Gutter
+ Not Considered.
+25
+Eave Gutter
+ 0.5 TCT, PPGL Gutter considered
+..
+26
+Cage Ladder
+ 1 no Considered 
+27
+Brackets for Utility
+ 1 No Bracket of 600 mm is Consider 
+for  side
+ wall & end wall Columns. 
+28
+Fascia
+Facia is considered to cover the ridge all around periphery of the building.
+29
+Purlin
+Min 2 mm thick 345 MPa, 120 GSM. 
+30
+Roof Insulation
+Not Considered.
+31
+Louvers 
+Not Considered
+32
+Lifeline
+Considered.
+33
+Canopy Soffit
+Considered.
+34
+Mezzanine Area Floor 1
+ Grid 4- 14 & Grid A-B’- 5.50 M 64.40 M= 355 SQMT (Approx.)&   
+  Grid 12- 14 & Grid B’-F – 9.50 M 23.20 M= 220 SQMT (Approx.)
+35
+Mezzanine Area Floor 2
+  Grid 4- 14 & Grid A-B’- 5.50 M 64.40 M= 355 SQMT (Approx.)
+36
+Mezzanine Height
+Floor 1 – 6m & Floor 2 – 9m from FFL to top level
+37
+Deck Panel
+0.8 mm thick 345 MPa 120 GSM considered
+38
+Staircase for mezzanine
+1 No. Considered
+TECHNICAL POINTS: 
+Ridged frame 1 to 14 Nos.
+Steel Columns Not Designed to Support Block Wall Lateral Loads.
+All columns are considered to be started from 300 mm below FFL. Columns between GL -A to F/1 to 4 are
+Considered to be started from 5 m below FFL.
+Down take Pipe are considered enclosed in ground.
+All designs are made considering Built-up of 350MPa & HR of 250MPa UNO.
+Any deviation in data mentioned above will lead to change in weight.
+Any change in No of Canopies will lead to change in Weight.
+Consider roofing sheets weight as per your company catalogue.
+Fixed base are considered on Main frame columns. Pinned base are considered for endwall columns. 
+Min Thickness built up web – 5 mm & Flange – 5mm Considered.
+3D Analysis is done for the structure.
+Future mezzanine is considered along Grid 12- 14 & Grid B’-F & Grid 1- 4 & Grid A-F.
+Only loading is considered for false ceiling. Supporting structure is not considered in tonnage.(approx.48 MT)
+Only loading is considered for Pipe rack. Supporting structure is not considered.
+Non Expandable rigid frame is considered on both the end walls.
+Puff panel Support Structure weight not considered in tonnage sheet. It will be 
+approx..
+ 20.6 MT 
+Sr.No
+.
+Description
+Material Grade and Finish
+1
+Primary built-up member 
+A572 -Grade 50 or Equivalent Grade 345MPa. TATA/JSW/SAIL
+2
+Hot rolled sections 
+A527 grade36,345Mpa Pushpak / Apollo
+3
+Roof Purlins
+120 GSM,345 MPA GI purlin considered , Make- AMNS/ JSW
+4
+Roof and Wall cladding 
+Make- JSW / Tata Steel, SRI for BGL will be more than 50% for roof sheet and PPGL RMP coated sheet for cladding.
+5
+Anchor bolts for foundation
+IS 2062 E 250A with 250 
+Mpa
+ yield stress.
+6
+Primary connection bolts, Nuts & Washer
+High strength bolts Grade 8.8 complying to IS-1367,
+IS-6623, IS-6649.
+7
+Self-drilling screw
+Class -3 screw of make 
+Tuffix
+ / BDN
+8
+Primary member and surface preparation. 
+SA 2.5 Sand Blasting
+9
+Painting      
+One coat of Zinc phosphate Primer & 1 coat of synthetic enamel  finish paint of  100 microns consider at plant & touch up at site. 
+552704074358500
+    Design Loads (As Per Estimation Design sheet)
+Sr. No.
+Description
+KN/M2
+1
+Location
+Pune
+2
+Wind Zone
+39m/s
+3
+Seismic Zone
+Zone - III
+4
+Dead load
+0.12
+5
+Live Load
+0.57
+6
+Collateral Load 1
+0.2 for Solar 
+7
+Collateral Load 2
+0.25 
+kN
+/
+sqm
+ on roof for Puff Panel, will be compensate from Roof LL.
+8
+Collateral Load 3
+70 kg/
+rmt
+ on columns for Pipe rack
+9
+Additional Load on Columns 4
+600 kg/unit on columns for cooling units Grid 4-12 & E-F grid (in each grid one unit of 4.00x 1.00 m)
+10
+Collateral Load 5
+0.4 
+kN
+/
+sqm
+ on roof for Firefighting piping /Sprinkler system
+11
+Load on Columns
+100 kg/
+rmt
+ for Fire-fighting piping /Sprinkler system
+Deflection Limits
+For Main Frames
+Horizontal: H/200
+Vertical: L/180
+For Purlins / Girts
+For Purlins / Girts: H/ 180
+DESIGN CRITERIA:
+Main Design Building Codes:
+Main Frame members & Hot rolled in accordance with latest edition of American Institute of steel Construction of -2005- ASD.
+Cold Formed members are designed in accordance with the latest edition 
+of  American
+ Iron & Steel Institute ( 2002).
+All welding is done in accordance with the AWS D1.1:2015.
+Loading Code IS: 875(Part I, II, IV, 
+V
+) – 2015.
+Wind Loads as per IS: 875(Part III) – 2015. 
+Seismic Loads considered as per IS 1893-2016.
+Deflection limits are follows as per AISC -2016.
+Manufacturing dimensional tolerances are in accordance with the requirements of the 1996 Edition of the Metal Building Manufacturer Association(MBMA)of the USA.;” Low rise building systems Manual”.
+STANDARD SUPPLIED ITEMS
+The following are included to supply.
+Rigid frame structural, rafters with end plates, purlins.
+All necessary flashings, trims, gutter and down spout.
+Roofing and cladding sheet.
+Structural hardware & sheeting fasteners.
+End lap sealant.
+Bracing.
+Skylight.
+Turbo vent. 
+Anchor bolt and template.
+Poly carbonate sheet.
+  SUPPLY / DELIVERY PERIOD
+Shall Be discuss and agreed during technical and commercial meeting.
+PART – 2: COMMERCIAL DOCUMENT
+As per 
+Arkoo
+ Design
+ Approximate Tonnage – 248.6 MT +/-4.5%
+Sr.No
+Primary Steel
+Weight (Kg.)
+Rate
+Basic Amount
+1
+Built-Up Steel
+1,45,448
+89.5
+13017596
+2
+Hot-Rolled (including bracings)
+7,812
+89.5
+699174
+3
+Connection Bolts
+4,492
+148
+664816
+4
+Anchor Bolts & Templates
+4,224
+86
+363264
+5
+Secondary Steel
+41,086
+92
+3779912
+6
+Roof Sheet Screw Down BGL
+11,421
+95
+1084995
+7
+Wall Sheet RMP PPGL 
+19,259
+107
+2060713
+8
+Roof / Wall Components
+4,506
+135
+608310
+9
+Deck Sheet
+10,343
+92
+951556
+A
+Total Supply 
+2,48,591
+93.45
+23230336
+B
+Installation Charges 
+2,74,786
+13.70
+3764568
+Total ( A+ B) 
+2,74,786
+107.15
+26994904
+           Note 1: Above estimated weight may change up to +- 4-5% after design.
+                Note 2:  Any local issue settlement payment needs to in customer scope.  
+PAYMENT TERMS:
+20% - Advance along with purchase.
+20% - Against Submission of general arrangement (GA) drawings.
+20% - After dispatch of foundation bolt.
+40% - Against Performa Invoice before dispatch of materials.
+Erection:
+30% Mobilization advance.
+35% after Completion of Structural Erection.
+30% after completion of Roof sheet and wall sheet.
+5% after Handover.
+Terms & Conditions
+GST 18% will be extra.
+Above rates are including loading, unloading and Transportation charges.
+CAR policy charges will be charge extra as required.
+Electricity and water required work at site shall be provided by Client.
+If our Work front not Available from client end, ideal mobilization /demobilization charges will be applicable and schedule may be extended accordingly.
+Door Fixtures, Sheeting barricade, GI Strap of earthling conductor and MEP Works are not in our scope.
+Concrete embeds plates or weld plate, civil, mechanical and electrical design and materials, foundation and masonry design / work / materials, grouting of column are not in our scope of work.
+Setting of anchor bolt – (Physical setting or fixing) Arkoo Pre Build Pvt Ltd will check dimensional accuracy of anchor bolt set out.
+Any product or service that is not early specified in this proposal is excluded from Arkoo Pre Build Pvt Ltd scope of work.
+PART – 3: STANDARD TERMS & CONDITIONS
+Index of Standard Terms and Conditions:
+Scope & Issue of Order.
+Prices, Taxes and Duties.
+Validity.
+Standard Payment Terms.
+Approval of Drawings.
+Design and Supply Exclusions.
+Design Calculations (Optional).
+Order Amendment / Change.
+Cancellation of Orders.
+Jobs on Hold.
+Release for Production.
+Material Substitution.
+Sub-Contracting.
+Pre-Dispatch Inspection.
+Storage/Stacking of Produced Materials.
+Material Dispatch and Partial Shipment.
+Buyer Pick-Up Shipments.
+Combined Shipments.
+Unloading of Material at Job Site for Supply Only Contacts.
+Permits and Fees.
+Erection of Buildings in Supply Only Contracts.
+Erection by APBPL.
+Water Leakage Testing of Roofing Work.
+Shortage of Materials.
+Field Modifications.
+Ownership of Excess Material at Site.
+Stability Certificate.
+Warranty.
+Completion and Acceptance.
+Indemnification for Modifications, Adaptations and Repair.
+Consequential Damages.
+Liquidated damages.
+Representations and Warranties of Buyer.
+Confidentiality.
+Force Majeure.
+Governing Law & Dispute Resolution.
+Waiver.
+Successors & Assigns.
+Survival
+Headings.
+Standard Terms and Conditions:
+This offer (also known as proposal or quotation) is subject to the following terms and conditions as established by Arkoo Pre Build Private Limited, hereinafter referred to, as ‘APBPL’, to govern the design / sale / shipment / erection (as applicable and defined in scope of work) of Pre-Engineered Buildings / Structural Steel Fabrication work that is designed / manufactured / processed by APBPL and/or erected by/through and the following terms and conditions are essence of the contract between APBPL and Buyer.
+Scope & Issue of Order:
+After APBPL submits this Offer to the Buyer, the same may be revised until all technical and commercial matters are agreed upon by and between APBPL and Buyer. Once all matters are agreed upon and are included in a final APBPL offer, two (2) authorized representatives of the Buyer, of which, one would be the Buyer’s Consultant where the Buyer has appointed a consultant (copy of appointment of whom [consultant] would be submitted to APBPL, duly certified by the Buyer), will duly sign, stamp and execute the attached Order form, a standard document that is provided with and attached to all APBPL proposals.
+ On execution of the said Order Form, in the manner as more appropriately detailed hereinabove (except confidentiality clause hereof and incidental clauses, which will be applicable on receipt of this Offer by the Buyer notwithstanding non receipt of the express acceptance of this offer by Buyer), and receipt of advance payment, payable by Buyer on execution of the Order, as detailed elsewhere herein, the Order will be binding contract and agreement between APBPL and Buyer and this is the only understanding / agreement / contract between APBPL & Buyer and only the terms which have been expressly stated in this offer will prevail, including any amendment(s) mutually agreed upon in writing in accordance with the Order amendment provisions as detailed elsewhere herein.
+ Only duly executed orders, as detailed hereinabove, accompanied by advance payment as detailed elsewhere herein, are binding upon APBPL and acted upon by APBPL. Orders without advance payment are considered incomplete are placed on hold until the appropriate corrective action is taken.
+Prices, Taxes and Duties:
+In the case of supply orders i.e., where the erection is not done by APBPL, the prices quoted are Ex- Works (INCOTERMS) and in the case of Supply and erection by APBPL the prices are CIF (INCOTERMS) and are exclusive of any and all taxes, duties or levies including those governing the sale of goods or rendering of services or movement of goods including but not limited to Octroi, Entry Tax, local body tax etc., that may be applicable at the time of dispatch of materials and or billing for services, which will be exclusively borne by the Buyer over and above the prices quoted by APBPL. In the offer, any suggestion of Taxes, (if any) is merely indicative and not definitive. Taxes, duties or levies will be levied as detailed hereinabove. The provision with respect to taxes as detailed herein will prevail over any other inference.
+In the event of Buyer being entitled to any concessional rate of duty/taxes/levies, the credit for which APBPL can avail of or which APBPL can charge, only on performance of any stipulated act/deed of 
+Buyer, including but not limited to providing any document/form/certificate, APBPL shall first charge full rate of duty/taxes/levies and on Buyer complying with requisite procedures and submitting required documents of compliance, within time frame stipulated by statute/concerned authorities, APBL shall refund the differential amount to Buyer.
+6283579346710
+ PRICE ESCALTION CLAUSE:
+Our commercial offer is based on the prevailing raw material prices. However, as the steel prices are volatile, any increase in raw material/steel prices at the time of procurement, beyond ± 2% shall be reimbursed at actuals, on submission of claim with supporting documents.
+This clause is also applicable in the following cases;
+Any delay on account of approval of GA/ design drawings
+Any delay in release on payments as per agreed terms
+Any HOLD on the project.
+Validity:
+Any offer/proposal by APBPL is valid for a period of ten (10) days only.
+Standard Payment Terms:
+Unless otherwise detailed in the Offer, i.e., in the event of distinctive or special terms of payment being offered to the Buyer by APBPL, at the sole discretion of APBPL, based on evaluation of various considerations, the following standard payment terms will be applicable as detailed hereunder:
+In Supply Only Contracts of:
+20% advance along with purchase;
+20% against approval of general arrangement (GA) drawings 
+60% after Inspection at our factory against Performa Invoice before dispatch of materials.
+In Erection Contracts:
+25% Mobilization advance.
+25% after Completion of Structural Erection.
+25% after completion of Roof sheet and wall sheet.
+25% after Handover.
+Release to production by the APBPL Finance Department, i.e., financial clearance in the form of APBPL Accounts Department ‘No Objection Certificate’. This will be done when the Buyer fulfills all the commercial terms of contract.
+In case the payment is not received in sixty (60) days in terms of the financial obligations of the Buyer, APBPL has right to cancel the Order and Order Cancellation clause detailed elsewhere here in will become applicable and Buyer will have no right to claim any material against the same.
+6218914402258
+Approval of Drawings:
+Approval drawings will be prepared by APBPL in accordance with the stipulated requirements of the Buyer, if included in APBPL’s scope of work i.e., if the drawings are not provided by the Buyer.
+If the building is attached to or built upon any existing building or any element/component thereof, APBPL will not issue approval drawings until a report prepared by a certified surveyor is provided to APBPL by the Buyer duly certifying the strength, stability and load bearing/supporting capacity of the existing building or any element/component thereof, as may be applicable.
+Two (2) sets of Approval Drawings will be provided to the Buyer by APBPL. One set must be signed by two (2) authorized representatives of the Buyer, of which one would be the Buyer’s Consultant (where the Buyer has appointed a consultant) and returned to APBPL bearing the notation - “APPROVED”. One set of the same may be retained by the Buyer.
+The information presented in the Approval Drawings is preliminary in nature and is not intended for uses such as setting anchor bolts, designing foundations and other construction activities.
+The approval of these drawings by APBPL will be accepted only in the form of the Buyer’s and Buyer’s Consultant’s (where Consultant has been appointed) signature, appearing within the “APPROVAL” box/area on the Approval Drawings as furnished by APBPL. In the interim, any 
+e- mail approval will be acceptable subject to:
+E-mail being received from:
+The designated representative of the buyer And
+The Buyer’s Consultant (if appointed by Buyer);
+The physical (printed) copies of signed drawings being submitted to APBPL within fifteen (15) days
+            of the e-mail confirmation(s).
+Buyer’s Approval must be received by APBPL with Seven (7) days vide:
+Either approval as detailed hereinabove on the physical (printed) copies of drawings submitted by APBPL to Buyer or
+through interim e-mail confirmation (followed by printed copies as detailed elsewhere herein); Beyond which APBPL shall not be held responsible and or liable for any delay in delivery of goods. Delays will become subject to price review. A delay in the return of approval drawings may affect the pricing and overall project cycle, including delivery of the goods. In the event of delay in receipt of the Buyer’s Approval beyond thirty (30) days, the contract price and delivery schedule in effect at that time as determined by APBPL will be applicable which shall be binding upon the Buyer.
+The Sets of drawings that are signed and approved in the designated manner will be considered final and binding upon both the parties, i.e., Buyer and APBPL.
+Comments noted on returned approval drawings, that change the previously agreed upon scope of work, must appear in RED INK and be accompanied by an ‘Order Amendment Letter ‘that is duly signed and accepted by the Buyer and Buyer’s Consultant (if appointed by Buyer).
+Approval drawings for standard buildings are normally submitted within three (3) weeks of request. Approval drawings for more complex buildings may require a longer period of preparation
+Design and Supply Exclusions:
+APBPL supplies only materials that are clearly described in its proposal under “Building Description” and “Standard Supplied Items” or covered by written, accepted and signed ‘Order Amendment Letter(s)’.
+APBPL does not supply, nor does it accept responsibility for the design or construction of any civil construction work, including but not limited to, column footings, ground slabs, tie beams, masonry walls and other concrete works. APBPL does not accept responsibility for any material or service not specified in the final accepted proposal / contract and/or ‘Order Amendment Letter(s).
+Design Calculations (Optional):
+For projects that require approval, the structural design calculations may be included with the approval drawings, if requested.
+Standard structural design calculations include:
+Material specifications & design assumptions;
+Design of the primary & secondary structural framing;
+Wind bracing design;
+Column reactions.
+Additional engineering fees may be levied for the preparation of design calculations that require a greater level of analysis than the standard calculations.
+Order Amendment / Change:
+Once a contract is signed and accepted, any subsequent amendment(s) / change(s) / revision(s) to the order may lead to a variation in price and delivery period, requiring execution of an ‘Order Amendment Letter’, prepared by APBPL and signed by the Buyer and Buyer’s Consultant (if Buyer has appointed any Consultant). This letter will, describe the specific change(s) and indicate the impact these changes may have on price and/or delivery of the Order. No further action regarding processing of the Order will be taken by APBPL until the ‘Order Amendment Letter(s)’ has been signed as accepted by the Buyer and delivered to APBPL. Any interim e-mail confirmation thereof will be acted upon by APBPL; however, the physical (printed) copies of the same must be submitted to APBPL within fifteen (15) days of the e-mail confirmation(s).
+The cost of any fabricated components that are rendered useless by an order amendment, initiated after the start of fabrication, will be charged to the Buyer’s account and the Buyer will be responsible and liable towards payment of the same without demur or protest.
+Cancellation of Orders:
+In the event that an Order, duly executed, is cancelled by Buyer, the greater of the following will be deemed to be applicable cancellation charges:
+Twenty per-cent (20%) of the total contract amount or;
+All actual charges incurred by APBPL (and its contractors / suppliers) up to the time of receipt of the notice of cancellation or;
+Amount received as advance by APBPL.
+Cancellation charges are due immediately upon the receipt by APBPL of the Buyer’s notice of cancellation.
+Jobs on Hold:
+All costs that are incurred by APBPL when a job is placed “On Hold” by the Buyer or by APBPL on account of non-payment and/or non-compliance of any term(s) of the Order by the Buyer or as provided elsewhere herein, after material procurement by APBPL and/or the commencement of manufacturing, the Buyer will be charged two per-cent (2%) per month of the Order value.
+A job that is not released for production within sixty (60) days of Order, for whatever reason (including lack of technical clarification), will be put “On Hold”. APBPL reserves the right to adjust the price of such a job according to APBPL’s billing rate applicable at the time of release from its “On Hold” status.
+Release for Production:
+APBPL will release the building for Production and determine the Production and dispatch schedules only after all of the following are fulfilled:
+Receipt by APBPL of the physical (printed) copies of the duly “Approved” drawings, signed by the Buyer and the Buyer’s Consultant (were appointed by the Buyer).
+Receipt and acceptance of the final ‘Order Amendment Letter(s)’, where applicable.
+Release to production by the APBPL Finance Department, i.e., financial clearance in the form of APBPL Accounts Department ‘No Objection Certificate’. This will be done when the Buyer fulfills all the commercial terms of contract.
+For want of the forgoing, that portion of the order that is not released for production within thirty (30) days from the date of Contract/ Purchase Order will be subject to a price increase in accordance with the new current prices posted at the end of the above noted time period.
+Material Substitution:
+APBPL reserves the right to substitute material equivalent or superior to that originally specified when a standard inventory item is out of stock or when product development improvements make substitution necessary.
+When special paint supplier is specified by the Buyer or Buyer’s Consultant and paint is found to have application problems and/or extended drying times, APBPL will recommend substituting it with an equivalent and suitable supplier, subject to final approval by the Buyer or Buyer’s Consultant. Otherwise, delivery period shall be extended to accommodate for the additional required drying time.
+Sub-Contracting:
+APBPL reserves the right to sub-contract part or its entire supply and/or erection contract to APBPL contractors in accordance with APBPL’s requirements.
+Pre-Dispatch Inspection:
+APBPL operates in accordance with its standard quality plans and procedures during the production and shipment of its products.
+Inspection of APBPL products at the APBPL plant or APBPL’s Contractor’s location(s) by a Buyer, or by Buyer’s authorized representative, (if required by a specific supply contract) will be permitted by APBPL. Such inspection will be scheduled upon receipt of a written request for such inspection by the Buyer.
+APBPL shall not be held responsible or liable for damage caused to the exposed goods after it has been stored at APBPL’s or APBPL’s Contractor’s premises, longer than ten (10) days. Such damage may include deterioration of the paint coating for which APBPL shall not be responsible and/or liable
+Material Dispatch and Partial Shipment:
+APBPL is expressly entitled and permitted to make partial shipment(s) of the supply order in accordance with production schedule(s) and/or other considerations.
+When APBPL makes partial shipment, each shipment will be assigned a prorated value of the dispatched materials based upon the accepted terms of payment covering the total job value.
+Materials in part or full will be dispatched by APBPL to the Buyer only after APBPL Accounts department issues clearance in the form of ‘No Objection Certificate’ indicating that the payment terms have been duly adhered to by the Buyer and APBPL has received the due payment in full or approximate prorated value (i.e., with variation of +/- 10%) of the dispatched materials based upon the total job value.
+Buyer Pick-Up Shipments:
+Buyer may pick-up the materials provided that the payment procedures have been adhered with and APBPL Accounts department has issued clearance in the form of ‘No Objection Certificate’ indicating adherence of payment terms by the Buyer.
+The Buyer must obtain an assigned loading date and time from APBPL.
+The Buyer must provide suitable trailers for loading by APBPL.
+The Buyer’s representative or driver must check and sign a receipt for the APBPL materials after providing authorizing letter with specimen signature of the representative or driver with copy of personal identification proof of the said representative or driver vide courier or e-mail and the said representative or driver too should provide copy of identification proof at the time of the acceptance of delivery from APBPL.
+Combined Shipments:
+APBPL is occasionally obliged to include a small quantity of material (perhaps a back-order or urgent material request) within a shipment destined for another Buyer in the same area or territory as the location of site of Buyer. All Buyers stand to benefit from this mutual cooperation and APBPL is thus specifically permitted the same.
+Unloading of Material at Job Site for Supply Only Contacts:
+Unloading of vehicle(s) at the job site is the sole responsibility of the Buyer. The Buyer is expected to provide suitable equipment for unloading the material. If a site is inaccessible or not ready to accept the material, another site for unloading must be provided by the Buyer.
+The Buyer is solely responsible for the condition of the job site in terms of the safety of the trucking company driver and the APBPL material.
+The Buyer is responsible for accurately checking the materials upon arrival and unloading. Any discrepancies must be indicated on the material dispatch note.
+A receiving representative of the Buyer cannot refuse to accept an entire shipment because some portion of that shipment is damaged or missing. Damaged materials must be indicated on the material dispatch note and reported to APBPL immediately with photographs of the damaged material.
+Permits and Fees:
+It is the Buyer’s responsibility to ensure that all the plans and specifications, including those produced by APBPL, comply with the applicable requirements of all concerned building authorities and it is the Buyer’s sole responsibility to obtain and pay for all building permits, licenses, utility connections, occupancy fees as well as any other fees required by any local, political or other regulatory authority(is) in connection with the work provided for in the contract, including but not limited to, permits/permissions for loading/unloading, working, erection or installation of any product.
+If erection is to be completed by the APBPL erection team, a copy of the approved building permit(s) must be provided to APBPL by the Buyer, prior to the commencement of work. If erection work must be deferred due to any issue/s with respect to building permit/s, the cost of such stoppages, standing time or demobilization will be charged to the Buyer’s account.
+ Erection of Buildings in Supply Only Contracts:
+The Buyer will be solely responsible for the quality of erection of APBPL building when the erection is not carried out by the APBPL. APBPL assumes no liability for, and the Buyer will hold APBPL harmless in connection with any defects in the erection of buildings or such defects as loose connections, missing parts, roof leaks, damaged sheets, omission of sealer, scratched surfaces, poor alignment, or inadequate drainage that are the result of the erection process.
+At the discretion of APBPL the Buyer will permit APBPL’s personnel to inspect the erection work at any time during the erection process.
+ Combined Shipments:
+APBPL is occasionally obliged to include a small quantity of material (perhaps a back-order or urgent
+material request) within a shipment destined for another Buyer in the same area or territory as the
+location of site of Buyer. All Buyers stand to benefit from this mutual cooperation and APBPL is thus
+specifically permitted the same.
+ Unloading of Material at Job Site for Supply Only Contracts:
+Unloading of vehicle(s) at the job site is the sole responsibility of the Buyer. The Buyer is expected to provide suitable equipment for unloading the material. If a site is inaccessible or not ready to accept the material, another site for unloading must be provided by the Buyer.
+The Buyer is solely responsible for the condition of the job site in terms of the safety of the trucking company driver and the APBPL material.
+The Buyer is responsible for accurately checking the materials upon arrival and unloading. Any discrepancies must be indicated on the material dispatch note.
+A receiving representative of the Buyer cannot refuse to accept an entire shipment because some portion of that shipment is damaged or missing. Damaged materials must be indicated on the material dispatch note and reported to APBPL immediately with photographs of the damaged material.be deferred due to any issue/s with respect to building permit/s, the cost of such stoppages, standing time or demobilization will be charged to the Buyer’s account.
+Erection of Buildings in Supply Only Contracts:
+The Buyer will be solely responsible for the quality of erection of APBPL building when the erection is not carried out by the APBPL. APBPL assumes no liability for, and the Buyer will hold APBPL harmless in connection with any defects in the erection of buildings or such defects as loose connections, missing parts, roof leaks, damaged sheets, omission of sealer, scratched surfaces, poor alignment, or inadequate drainage that are the result of the erection process.
+At the discretion of APBPL the Buyer will permit APBPL’s personnel to inspect the erection work at any time during the erection process.
+Erection by APBPL:
+Buyer has to provide a safe, secure and guarded environment for working and for the safety and security of APBPL’s men and materials/chattels at site. Any/all liaison and/or cost or management thereof required at the site with any local, political or Government or regulatory authority(
+ies
+) apart from EPF and Labor license.
+The APBPL erection team will undertake building erection only on a clear, leveled, compacted and unobstructed building foot print, with suitable uninterrupted access for unloading vehicles, erection equipment and storage of materials. Access must be provided around each building for cladding & accessories storage. The ground surface of all working areas must be suitably compacted to accommodate the use of forklifts or cranes.
+Prior to the arrival of the APBPL erection team on site, the anchor bolts must be precisely set by Buyer, accurately, with zero tolerance with respect to line and level. All anchor bolts set in place must have the appropriate nuts and washers installed on cleaned threads. Any pre- erection inspection responsibility of APBPL, if specifically agreed upon in writing by APBPL, is limited to verifying the ‘center line’ and levels of anchor bolt castings which is responsibility of the Buyer. It is expressly elucidated that factory made Pre-engineered Buildings / Metal Building Structures / Heavy Structural Steel Members etc., are exactly fabricated and even minor variation in anchor bolt settings leads to chain reaction causing major issues in installation and erection.
+At an additional cost, agreed to be borne and paid by the Buyer, APBPL may be requested by the Buyer to check the position and level of the anchor bolts prior to the pouring of the concrete foundations. This does not absolve the Buyer’s contractor from his responsibility for accuracy. Any additional work or rework required due to misplacement of anchor bolts or faulty concrete will be the responsibility of the Buyer.
+If erection is delayed due to the non-completion of civil works, or other causes, APBPL will not be responsible for the deterioration of the primer paint, or the cleaning of the manufactured goods after delivery to site.
+APBPL will not be responsible for any cleaning of the columns or cladding after pouring of the concrete slab.
+APBPL will not be responsible for grouting under base plates after erection and alignment. The Buyer will be responsible for finalizing the grouting prior to applying the design loads including cladding. APBPL shall not be responsible for the repair of any damage to building components caused by others. 
+Any necessary repairs will be performed only upon receipt by the APBPL erection team of written notification of acceptance of the changes by the Buyer in the form of a ‘Order Amendment Letter’.
+Any deviation from these standard erection conditions will become subject to price review.
+APBPL reserves the right to sub-contract part or all of its erection contract to contractors who will execute the job in accordance with APBPL’s erection requirements.
+Water Leakage Testing of Roofing Work:
+At the discretion of the Buyer, any roofing work may be tested by the Buyer for water leakage by pouring or spraying of water on the completed roofing, for which, the Buyer will, at their (i.e., Buyer’s) own cost, arrange for suitable quantity of water either through water storage tanks or tankers and equipment/accessories (pumps and pipes) for pouring or spraying of water. At the request of the Buyer, APBPL shall depute their team for conducting the said test for and on behalf of the Buyer without any additional fees and/or charges.
+The water leakage test will be conducted within two (2) days of APBPL intimating the Buyer of the roofing work being ready for undertaking water leakage test.
+In the event of any delay beyond two (2) days by the Buyer in arranging the water supply for water leakage testing or Buyer’s representative not being available or the test not being conducted for any other reason whatsoever, the Buyer will be responsible and liable for wages/salary of the relevant APBPL team or APBPL’s Contractor’s team, on site, and all incidental expenses thereof, including, but not limited to, boarding and lodging for a maximum period of seven (7) days, after which, APBPL shall not be responsible and/or liable to provide labor to conduct the said water leakage test and it shall be deemed that the Buyer has waived right to conduct water leakage test and APBPL shall not be held responsible and or liable for any consequences thereof and the Buyer will be deemed to have “Accepted and Released By Concession” the respective work without any further or other recourse.
+On the water leakage test being conducted and in the event of any leakage being detected, APBPL shall plug such leakage/s and at the discretion of the Buyer, on such intimation by APBPL to the Buyer, the Buyer shall again conduct the water leakage test on the same terms as detailed hereinabove but within two (2) days of APBPL intimating plugging of leakage(s). In the event of any delay by the Buyer in conducting further test(s), the Buyer will be responsible and liable for wages/salary of the relevant APBPL team or APBPL’s Contractor’s team, on site, and all incidental expenses, including, but not limited to, boarding and lodging and in the event of Buyer failing to conduct further water leakage test(s) within two (2) days as stipulated herein, it shall be deemed that the Buyer has waived right to conduct further water leakage test and APBPL shall not be held responsible and or liable for any consequences thereof and the Buyer will be deemed to have “Accepted and Released By Concession” the respective work without any further or other recourse.
+Post conclusion of the water leakage test(s), the Buyer shall certify the Water Test Report certifying that the Buyer is satisfied of the roofing being in order and absolve APBPL of any and all responsibility and/or liability thereof and Buyer shall not withhold any payment due to APBPL.
+APBPL shall not be responsible or liable for any water leakage after Buyer issuing the water leakage clearance certificate.
+In the event of the Buyer opting not to test the roofing for leakage, APBPL shall plug any water leakage problem detected during the first monsoon season which is not attributable to any mischief and/or breakage or damage after APBPL completes erection, in the interim however, no amounts due and payable by the Buyer to APBPL shall be withheld by the Buyer.
+At any time after responsibility of APBPL to plug water leakages ceases as determined elsewhere herein, Buyer may obtain services of APBPL to plug any water leakage in the roof on such commercial and other terms and conditions as determined between the parties from time to time.
+For the purpose of clarity, it is specified that this clause has been specifically inserted owing to experience of APBPL, that, at times and under various circumstances, including but not limited to 
+malafide
+ intent of any entity, including but not limited to, non-co-operating and/or disgruntled employees or other representatives / contractors / suppliers of the Buyer, such miscreants damage roofing/cladding [the only vulnerable components of a building – other building members e.g., columns and beams generally being impregnable without causing safety hazard. It is also experienced by APBPL that roofing / cladding damage is caused in course of equipment installation and/or cleaning of the roof etc., and the same not being owned up by employees / contractors / representatives of the Buyer, the onus is wrongfully forced.
+Shortage of Materials:
+Whenever a material consignment is received on site by anyone other than the APBPL erection team, the dated signature of the Buyer or his designated representative constitutes a formal acknowledgment of the correct receipt of the consignment with respect to quality and quantity.
+It is the sole responsibility of the Buyer or his representative responsibility to check the materials before signing and dating APBPL’s material dispatch note to indicate acceptance.
+Claims of shortages are only accepted by APBPL if received in writing within two (2) days of the date of the acceptance signature. If, after receipt of such claims, APBPL bills of materials and shipping lists are found to be correct by APBPL, replacement material will be supplied only upon written order for the additional ex-works costs and delivery costs from the Buyer or his representative.
+APBPL is not responsible for any consequential claims, losses, or liabilities alleged to arise from losses or shortages under any circumstances.
+Field Modifications:
+Any Field modifications and/or adjustments attributable to APBPL will not constitute grounds for charge- backs or refunds and it is expressly understood that Field work cannot be provided for within the contingency element and APBPL shall not be responsible for any consequential losses/costs.
+Ownership of Excess Material at Site:
+All material dispatched in excess of building requirements shall be the property of APBPL and APBPL will have the right to ownership, possession and to deal with the same at APBPL’s sole discretion or to APBPL’s order.
+Stability Certificate:
+APBPL will issue a stability certificate valid for a period of twenty (20) years from the date of completion of building (as per technical specifications of the building) and final handover to Buyer only in cases of supply and erection contract. The said stability certificate issued by APBPL shall be deemed to be null and void in the event of any damage, modification, adaptation, repair made to the building / work of APBPL or use of the building in any manner that is not as per the use stipulated by the Buyer to APBPL and APBPL shall not be responsible or liable thereof in any manner whatsoever. No stability certificate will be issued by APBPL in a supply only contract where erection is not done by APBPL.  
+Warranty:
+APBPL’s products are warranted against failure due to defective material or workmanship and covers only products that are utilized in the intended manner, for a period of one year after shipment or after erection (if erection is in APBPL’s) scope of work. No performance Bank Guarantee, Warranty, Performance Corporate Guarantee and Structural Stability certificate or any kind or after sales services would be applicable if the BUYER uses the building without clearing the complete commercials and without issuing provisional / completion certificate to APBPL.
+APBPL warrants that the structure will support the loads described in APBPL’s drawings and contract when properly erected, as part of a complete structural system designed by APBPL and made up only of parts made by APBPL, provided that the structure is used in the manner and purpose for which it was designed.
+No warranties are expressed or implied other than those described in these Terms and Conditions.
+In the event of breach of warranty, the limit of any claim shall be the correction or replacement of defective materials and correction of defective workmanship. Under no circumstances will APBPL be responsible for consequential losses/damages that are alleged or may arise.
+In the event of erection by APBPL, the building maintenance is warranted for 12 months from the date of acceptance by the Buyer.
+Completion and Acceptance:
+Upon notice by APBPL to Buyer of substantial completion of erection work, the Buyer shall determine that the work provided is satisfactorily completed and deliver to APBPL a signed completion certificate noted as to any items in need of correction or completion. Failure of the Buyer to deliver such noted completion certificate within ten (10) days after notice of substantial completion conclusively constitutes acceptance of the work as satisfactorily completed and waiver by the Buyer. If the work is substantially completed, except for minor items noted on the completion certificate that cannot be promptly corrected or completed due to circumstances beyond the control of APBPL, the work is deemed complete. In addition, occupancy of the building by the Buyer or any other entity with permission of the Buyer or otherwise, either partially or in whole, conclusively constitutes acceptance of the work as satisfactorily completed and waiver by the Buyer.
+Identification for Modifications, Adaptations and Repair:
+Buyer agrees and obligates himself to indemnify, hold harmless, and assume the defense of APBPL and their employees and contractors against any and all actions, claims, damage, liability, cost and expenses whatsoever in any manner resulting from or arising out of any modifications, adaptations, or repairs made to the building or work of APBPL, or misuse or use for non-specified purposes by employees or agents of Buyer or Buyer, unless authorized in writing by APBPL.
+Consequential Damages:
+APBPL is not liable for any consequential damages including that resulting from late supply of Materials and/ or erection of building or from short, damaged, defective and incorrect or misfit.
+Liquidated damages:
+APBPL shall not, under any circumstances whatsoever, be responsible or liable to the Buyer in respect of any liquidated damages.
+Representations and Warranties of Buyer:
+The Buyer expressly represents and warrants that they are qualified, duly organized, validly existing, in good standing under the laws of the jurisdiction of their incorporation/registration, having their place of business located at the address set forth herein, have all requisite corporate and other powers consents and approvals necessary to execute this Contract and that they are financially sound, financially competent and capable of entering into and honoring their financial commitments under this contract.
+Confidentiality:
+The Buyer nor any entity associated, employed or retained by Buyer including but not limited to employee(s), associate(s) etc., shall not disclose or make available to any third party, any information concerning the terms of this Offer, or any confidential or proprietary materials to which it may have gained access, or any information or data concerning any aspect of APBPL or APBPL’s operations, existing or future business dealings, or any other information regarding APBPL’s services unless otherwise required to be disclosed by any law, rule or regulation.
+Force Majeure:
+If any obligation(s) under this Offer is (are) unable to be performed by APBPL due to any act of God, occurrences of meteorological or geophysical nature, accident, strike or other labor dispute(s) etc., fire, riot, civil commotion, trade sanction or restriction, Government (or agency) action or decree or any action/situation, directly or indirectly interfering with or rendering burdensome the production, transportation and/or erection etc., under this Contract, by APBPL and/or its suppliers and sub- contractors then, APBPL shall not be deemed to be in breach of this Offer and/or responsible or liable for any direct, indirect or consequential loss(es) or damage(s) suffered by Buyer of any nature whatsoever.
+Governing Law & Dispute Resolution:
+The existence, validity, construction, operation and effect of this Offer / contract / agreement / understanding and all the terms and provisions thereof shall be determined in accordance with the laws of India.
+Any dispute or difference whatsoever arising between the parties out of or relating to the construction, meaning, operation, effect, performance or termination of this Offer or breach thereof which the parties are unable to resolve between themselves shall finally be settled by Arbitration in accordance with the Indian Act on Arbitration and Conciliation as prevailing from time to time, such Arbitration proceedings will be conducted in the English language at Vadodara and the Award made in pursuance thereof shall be binding on the parties and enforceable in any competent court of law shall be appointed by each party and the third Arbitrator shall be mutually appointed by the two (2) Arbitrators.
+Both parties shall equally contribute towards the cost of arbitration and any failure or refusal to contribute to the costs will not prohibit the Arbitral panel from proceeding with the Arbitration proceedings. The prevailing party in any such dispute will be entitled to recover the complete costs of Arbitration borne by it (including: its share of arbitration costs, the reasonable fees of attorneys and other professionals).
+Nothing in this Offer shall be construed to preclude any party from seeking injunctive relief in order to protect its rights pending mediation or arbitration. A request by a party to a court within the jurisdiction of Vadodara or as applicable to the city of Vadodara for such injunctive relief shall not be deemed a waiver of the obligation to arbitrate
+Waiver:
+No failure on the part of APBPL to exercise and no delay in exercising and no course of dealing with respect to, any right, power or privilege under this Offer shall operate as a waiver thereof, nor shall any single or partial exercise of any right, power or privilege under this Offer preclude any other or further exercise thereof or the exercise of any right, power or privilege. The remedies provided herein are cumulative and not exclusive of any remedies provided by law
+41    Successors & Assigns:
+APBPL and Buyer shall be deemed to include their successors or permitted assigns.
+42    Survival:
+Expiration or termination of this Offer will not affect any provision of this Offer which stipulates or entails fulfillment of obligations detailed in this Offer to do or restrain/abstain from doing any acts or deeds post expiration / termination of this Offer and such provisions shall be deemed to survive the expiration / termination of this Offer.
+43    Headings:
+The heading of any article and/or section herein is inserted for convenience of reference and is not deemed to affect the construction of the relative provisions.
+ARKOO PREBUILD STANDARD PRODUCT SPECIFICATION
+A standard APBPL System is made up of primary members, secondary members, connections, roof sheeting, wall sheeting, sheeting fasteners, sealer, closures, ridge caps, flashing and trim, mms and downspouts.
+Primary members:
+Primary structural framing shall include the transverse rigid frames, lean-to-rafters and columns, canopy rafters, interior columns (beam and column frames), bearing frame rafters and corner columns and end wall wind columns. 
+Secondary members: pre-Galvanized:
+Secondary structural framing shall include the purlins, girts eave struts, wind bracing, flange bracing, base angles, clips and other miscellaneous structural parts.
+41216334445Paint of structural members:
+All structural members shall be cleaned by wire brushing to remove dirt, grease, oil and loose mill scale and given shot blasting with one shop coat of red oxide primer and one coat of synthetic enamel paint (Smoke grey).
+41216337493Connections:
+All field connections shall be bolted (Unless otherwise noted). Primary bolted connections shall be furnished with high strength bolts conforming to the physical specifications of ASTM A325 (or equivalent). Secondary bolted connections shall be furnished with machine bolts conform to the physical specifications of ASTMA307 (or equivalent)
+41216336977Physical specifications of structural members:
+Members fabricated from plate or bar stock shall have flanges and webs joined on one side of the web by a continuous welding process and will confirm to the physical specifications of ASTM A572(Grade 50) or equivalent and having a minimum yield strength of 50,000 P.S.I (345 
+Mpa
+). Members fabricated by cold forming process shall conform to the physical specifications of ASTM A570 (Grade 50) or equivalent and having a minimum yield strength of 50,000 P.S.I (345 
+Mpa
+).
+Members fabricated from hot rolled structural shapes shall conform to the physical specifications of ASTM A572 (Grade 36) or equivalent and having a minimum yield strength of 36,000 P.S.I (250 
+Mpa
+).
+Rod and angle bracing shall conform to the physical specifications of ASTM A36 or equivalent and having minimum yield strength of 36,000 P.S.I (250 
+Mpa
+). All other miscellaneous secondary members shall have minimum yield strength of 36,000 P.S.I (250 
+Mpa
+).
+41216350602Sheeting fasteners: lf-drilling and self-tapping screws AS3566.1-2002 Corrosion resistance class 3.
+Flashing and trim:
+Flashing and trim shall be furnished at the rake, corners, eaves framed openings and wherever necessary to provide weather tightness and finished appearance. Color shall be white for rake and eave flashing and color of wall for corner flashings unless otherwise specified by client from one of APBPL standard range of color. Material shall be 26 G thick conforming to the physical specifications of ASTM A792 Grade C or equivalent and having minimum yield strength of 40,000 P.S.I. (550 
+Mpa
+).
+Eave gutters and downspouts:
+Eave gutters shall be box shaped, color coated, and 0.5 mm nominal thickness (26 Gauge) galvalume steel. The outside surface of the gutter shall be supported with color coated 0.5 mm nominal thickness (26 Gauge) galvalume straps to the eave member at a maximum spacing of 1.2 m.
+Downspouts shall be 110 
+dia
+ PVC pipe with galvalume cover. Downspouts shall have a 45-degree elbow at the bottom.
+Anchor bolts:
+These are normally supplied prior to the delivery of Pre- Fabricated Building. Delivery will be made after receipt of APBPL anchor bolts setting plans (marked “FOR CONSTRUCTION”) from our Engineering Department.
+E x c l u s 
+i
+ o n s:
+The supply price does not include the following and if any of the following are to be supplied, APBPL will quote separate prices on order from Buyer:
+Any kind of roof accessories except mentioned in.
+Cable Tray, Ventilation Duct, Pipe support structure.
+Any support structure for additional load considered.
+Roof Extractors, Roof fans, vents, pipe flashing.
+Ladders for roof access.
+Wall vents, fans, overhead doors
+Civil, Mechanical and electrical design and materials.
+Miscellaneous steel except as specified herein.
+Concrete embedded plates, expansion bolts or weld plate of any kind.
+Construction temporary bracing.
+Steel supports/bracing to accept collateral roof loads, except as referenced herein.
+Architectural services of any kind.
+All kinds of civil works.
+Doors, windows & any kind of window framing.
+Any other items not included in the building specifications included earlier.
+Any kind of internal partitions except those mentioned herein.
+Labor accommodation at site.
+Erection area will be well compacted for movement of our hydra and crane.
+Water and electricity free of cost supply at site.
+Material security will be in client scope.
+Site office and storage closed area required at site.
+Foundation bolt must be verified/checked by client or consultant prior to start the erection work at site.
+Grouting under steel column.
+Crane Rail, Crane.
+Anchor bolt casting.
+6250940426775
+SUPPLY CONTRACT AGREEMENT:
+We, M/s. ………………………………………………………………………………………….…………., do hereby unconditionally accept the Offer of M/s. Arkoo Pre Build Private Limited (‘APBPL’) detailed hereinabove for supply of materials and/or services, as more elaborately detailed therein and all terms and conditions of offer and undertake to make due and timely payments as detailed in the payment terms of the offer and honor our obligations.
+We acknowledge that our accepting and executing this offer confirmation constitutes a binding order and is tantamount to binding contract and Agreement between us and APBPL, enforceable in accordance with the terms of the Offer.
+ For M/s.---------------------------------------------------------------------------------------------------------------
+Signature: ……………………………………….………….
+Name: …………………………………………………………
+Designation: ……………………………………………….
+Authorized Signatory:
+Date: …………………………………
+Place: …………………………………….
+          For M/s.-----------------------------------------------  
+----------------------------------------------------------
+Signature: ……………………………………….………….
+Name: …………………………………………………………
+Designation: ……………………………………………….
+Authorized Signatory:
+Date: …………………………………
+Place: …………………………………….
+66401957086600

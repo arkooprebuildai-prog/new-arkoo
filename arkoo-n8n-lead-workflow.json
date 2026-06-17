@@ -1,0 +1,226 @@
+{
+  "name": "ARKOO Lead Management",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "arkoo-lead-capture",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [0, 0],
+      "webhookId": "arkoo-lead-capture"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.body['Customer Name'] }}",
+              "operation": "isNotEmpty"
+            },
+            {
+              "value1": "={{ $json.body['Phone Number'] }}",
+              "operation": "isNotEmpty"
+            },
+            {
+              "value1": "={{ $json.body['Lead Qualification Status'] }}",
+              "operation": "isNotEmpty"
+            }
+          ]
+        }
+      },
+      "name": "Validate Required Fields",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [220, 0]
+    },
+    {
+      "parameters": {
+        "operation": "lookup",
+        "documentId": {
+          "value": "1TphG3jI0yCdI7Ey6sbwhlfu1K51lPkWNQYSNKby__fY",
+          "mode": "id"
+        },
+        "sheetName": {
+          "value": "Sheet1",
+          "mode": "name"
+        },
+        "lookupColumn": "Phone Number",
+        "lookupValue": "={{ $node[\"Webhook\"].json[\"body\"][\"Phone Number\"] }}",
+        "options": {
+          "returnAllMatches": false
+        }
+      },
+      "name": "Check Duplicate Lead",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [440, -100],
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json['Phone Number'] }}",
+              "operation": "isEmpty"
+            }
+          ]
+        }
+      },
+      "name": "If Duplicate Doesn't Exist",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [660, -100]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "value": "1TphG3jI0yCdI7Ey6sbwhlfu1K51lPkWNQYSNKby__fY",
+          "mode": "id"
+        },
+        "sheetName": {
+          "value": "Sheet1",
+          "mode": "name"
+        },
+        "mappingColumnMode": "defineBelow",
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Customer Name": "={{ $node[\"Webhook\"].json.body[\"Customer Name\"] }}",
+            "Phone Number": "={{ $node[\"Webhook\"].json.body[\"Phone Number\"] }}",
+            "Email Address": "={{ $node[\"Webhook\"].json.body[\"Email Address\"] }}",
+            "Project Location": "={{ $node[\"Webhook\"].json.body[\"Project Location\"] }}",
+            "Project Type": "={{ $node[\"Webhook\"].json.body[\"Project Type\"] }}",
+            "Project Area": "={{ $node[\"Webhook\"].json.body[\"Project Area\"] }}",
+            "Estimated Budget": "={{ $node[\"Webhook\"].json.body[\"Estimated Budget\"] }}",
+            "Completion Timeline": "={{ $node[\"Webhook\"].json.body[\"Completion Timeline\"] }}",
+            "Lead Qualification Status": "={{ $node[\"Webhook\"].json.body[\"Lead Qualification Status\"] }}",
+            "Customer Requirements": "={{ $node[\"Webhook\"].json.body[\"Customer Requirements\"] }}",
+            "Date Added": "={{ new Date().toLocaleString() }}"
+          }
+        },
+        "options": {}
+      },
+      "name": "Append to Google Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [880, -200]
+    },
+    {
+      "parameters": {
+        "sendTo": "newleadnotification001@gmail.com",
+        "subject": "New Lead Assigned – ARKOO Lead Management System",
+        "emailType": "text",
+        "message": "Dear Sales Team,\n\nA new lead has been generated and assigned for follow-up. Please find the lead details below:\n\nLead Name: {{ $node[\"Webhook\"].json[\"body\"][\"Customer Name\"] }}\nContact Number: {{ $node[\"Webhook\"].json[\"body\"][\"Phone Number\"] }}\nEmail ID: {{ $node[\"Webhook\"].json[\"body\"][\"Email Address\"] }}\nProject Location: {{ $node[\"Webhook\"].json[\"body\"][\"Project Location\"] }}\nProject Type: {{ $node[\"Webhook\"].json[\"body\"][\"Project Type\"] }}\nProject Area: {{ $node[\"Webhook\"].json[\"body\"][\"Project Area\"] }}\nEstimated Budget: {{ $node[\"Webhook\"].json[\"body\"][\"Estimated Budget\"] }}\nCompletion Timeline: {{ $node[\"Webhook\"].json[\"body\"][\"Completion Timeline\"] }}\n\nLead Qualification Status: {{ $node[\"Webhook\"].json[\"body\"][\"Lead Qualification Status\"] }}\n\nCustomer Requirements:\n{{ $node[\"Webhook\"].json[\"body\"][\"Customer Requirements\"] }}\n\nAction Required:\nPlease connect with the customer at the earliest and update the lead status in the system after the interaction.\n\nRegards,\nARKOO Lead Management System\nARKOO",
+        "options": {}
+      },
+      "name": "Send Gmail Notification",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2,
+      "position": [1100, -200],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {},
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [0, 400]
+    },
+    {
+      "parameters": {
+        "sendTo": "newleadnotification001@gmail.com",
+        "subject": "⚠️ ARKOO Workflow Error",
+        "emailType": "text",
+        "message": "={{ 'An error occurred in the workflow.\\nError Message: ' + $json.execution.error.message }}",
+        "options": {}
+      },
+      "name": "Send Error Notification",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2,
+      "position": [220, 400]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Validate Required Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate Required Fields": {
+      "main": [
+        [
+          {
+            "node": "Check Duplicate Lead",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Duplicate Lead": {
+      "main": [
+        [
+          {
+            "node": "If Duplicate Doesn't Exist",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If Duplicate Doesn't Exist": {
+      "main": [
+        [
+          {
+            "node": "Append to Google Sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append to Google Sheet": {
+      "main": [
+        [
+          {
+            "node": "Send Gmail Notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send Error Notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "saveDataErrorExecution": "all",
+    "saveDataSuccessExecution": "all",
+    "saveExecutionProgress": true,
+    "saveManualExecutions": true
+  }
+}

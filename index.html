@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARKOO LMS — Admin Master Command Desk</title>
+  <meta name="description" content="Enterprise Lead Management System for Arkoo Pre-Build Pvt. Ltd. Global administrator console.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Decorative Spheres -->
+  <div class="glow-sphere glow-orange"></div>
+  <div class="glow-sphere glow-blue"></div>
+
+  <div class="main-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="logo-area">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="var(--color-amber)" />
+          <path d="M2 17L12 22L22 17" stroke="var(--color-amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M2 12L12 17L22 12" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-main">ARKOO</span>
+          <span class="brand-sub">PREBUILD</span>
+        </div>
+      </div>
+      
+      <div class="header-meta">
+        <span class="role-badge">
+          <span class="badge-dot"></span>
+          Principal Solutions Architect Console
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Grid Dashboard layout -->
+      <!-- LEFT COLUMN: ACTIVE PIPELINE & LANDING PAGE DATA -->
+      <div style="display:flex; flex-direction:column; gap:1.5rem; min-width: 0;">
+        
+        <!-- LEFT PANE: LEADS GRIDS, SIMULATION TOOL & RESET CONTROLS -->
+        <div class="panel-card" style="gap: 1.5rem;">
+          
+          <div class="panel-title-row">
+            <h2 class="panel-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              Active Pipeline Ledger
+            </h2>
+            <div class="sim-label" style="text-transform:none;">
+              System Clock: <span id="sim-clock-display" style="font-family:var(--font-mono); color:#ffffff;">Calculating...</span>
+            </div>
+          </div>
+
+          <!-- Ingestion Table -->
+          <div class="lead-list-scroll">
+            <table class="lead-table" id="admin-leads-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Lead Profile</th>
+                  <th>Source</th>
+                  <th>Status Machine State</th>
+                  <th>Timer / Countdown</th>
+                  <th>Score</th>
+                </tr>
+              </thead>
+              <tbody id="admin-leads-tbody">
+                <!-- Dynamically populated -->
+                <tr>
+                  <td colspan="6" style="text-align:center; padding:2rem; color:#64748b;">
+                    Connecting to server gateway database...
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Webhook Spawner Widget -->
+          <div class="sim-controller">
+            <span class="sim-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+              Automated Webhook Ingestion Emulator
+            </span>
+            <p style="font-size:0.75rem; color:#94a3b8; margin-top:-0.25rem;">
+              Trigger real-time payloads replicating Meta Business APIs or website forms to test instant lead mapping.
+            </p>
+            <div class="sim-control-row">
+              <button class="btn-industrial primary" id="btn-ingest-ig">
+                Instagram DM Ad Payload
+              </button>
+              <button class="btn-industrial primary" id="btn-ingest-web">
+                Website Contact Form
+              </button>
+              <button class="btn-industrial primary" id="btn-ingest-li">
+                LinkedIn Lead Ads Form
+              </button>
+            </div>
+          </div>
+
+          <!-- Time Machine Simulation Controller -->
+          <div class="sim-controller" style="border-color:#38bdf8;">
+            <span class="sim-label" style="color:#38bdf8;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              Grace Window & Fallback Timer Accelerator
+            </span>
+            <p style="font-size:0.75rem; color:#94a3b8; margin-top:-0.25rem;">
+              Advance virtual clock or accelerate time to instantly validate the 12-hour downgrade alerts and 24-hour cold transitions.
+            </p>
+            <div class="sim-control-row">
+              <button class="btn-industrial" id="btn-time-1h" style="border-color:rgba(56, 189, 248, 0.4);">
+                +1 Hour
+              </button>
+              <button class="btn-industrial" id="btn-time-12h" style="border-color:rgba(245, 158, 11, 0.6); color:var(--color-amber);">
+                +12 Hours (Phase 3 Check)
+              </button>
+              <button class="btn-industrial" id="btn-time-24h" style="border-color:rgba(239, 68, 68, 0.6); color:#f87171;">
+                +24 Hours (Phase 4 Check)
+              </button>
+            </div>
+            
+            <div class="sim-control-row" style="margin-top:0.25rem; border-top:1px solid rgba(148, 163, 184, 0.08); padding-top:0.5rem; justify-content:space-between;">
+              <div style="display:flex; align-items:center; gap:0.5rem;">
+                <span style="font-size:0.75rem; color:#94a3b8;">Simulated Clock Speed:</span>
+                <select id="select-clock-speed" class="form-input-industrial" style="width:120px; padding:0.25rem 0.5rem; font-size:0.75rem;">
+                  <option value="1">1x (Real-Time)</option>
+                  <option value="60">60x (1m = 1h)</option>
+                  <option value="3600">3600x (1s = 1h)</option>
+                  <option value="86400">86400x (1s = 1d)</option>
+                </select>
+              </div>
+              
+              <button class="btn-industrial danger" id="btn-system-reset">
+                Wipe DB & Reset Simulation
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- LANDING PAGE SUBMISSIONS LEDGER -->
+        <div class="panel-card" style="gap: 1.5rem;">
+          <div class="panel-title-row">
+            <h2 class="panel-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
+              Landing Page Technical Submissions
+            </h2>
+            <button class="btn-industrial" id="btn-export-excel" style="background:#10b981; border-color:#059669; color:#fff; padding:0.35rem 0.75rem; font-size:0.75rem; border-radius: 6px;">
+              📥 Export to Excel
+            </button>
+          </div>
+
+          <div class="lead-list-scroll" style="max-height: 300px;">
+            <table class="lead-table" id="landing-leads-table">
+              <thead>
+                <tr>
+                  <th>Profile</th>
+                  <th>Specifications</th>
+                  <th>Comments</th>
+                  <th>Submitted At</th>
+                </tr>
+              </thead>
+              <tbody id="landing-leads-tbody">
+                <tr>
+                  <td colspan="4" style="text-align:center; padding:2rem; color:#64748b;">
+                    Loading landing page submissions...
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT PANE: LEAD DETAIL ARCHITECTURAL QUALIFIER INSPECTOR -->
+      <div class="panel-card" id="admin-inspector-card">
+        
+        <div class="panel-title-row">
+          <h2 class="panel-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            Engineering Feasibility & Scoring
+          </h2>
+          <span id="inspector-overall-status">Select a Lead</span>
+        </div>
+
+        <!-- Inspector Content Body -->
+        <div id="inspector-content" style="display:flex; flex-direction:column; gap:1.25rem;">
+          <div style="text-align:center; padding:4rem 1rem; color:#64748b;">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:1rem; opacity:0.5;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <p>Select a lead from the active pipeline table on the left to examine detailed parameter scores, outbound notifications, and structural specifications.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- LOWER DECK: SYSTEM & EMAIL ROUTING LOGS TERMINALS -->
+    <div style="margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+      
+      <!-- System Server Log Monospace CLI -->
+      <div class="panel-card" style="max-height: 280px;">
+        <div class="panel-title-row">
+          <h3 class="panel-title" style="font-size:0.95rem;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+            Automated State Machine Logs (Server Terminal)
+          </h3>
+          <span class="status-pill warm" style="font-size:0.6rem; padding:0.15rem 0.45rem;">active telemetry</span>
+        </div>
+        <div class="terminal-panel" id="admin-server-terminal">
+          <div class="terminal-line info"><span class="timestamp">[20:30:22]</span> Connecting to backend state-driven workflow...</div>
+        </div>
+      </div>
+
+      <!-- Outbound Cross-Email Log Preview panel -->
+      <div class="panel-card" style="max-height: 480px;">
+        <div class="panel-title-row">
+          <h3 class="panel-title" style="font-size:0.95rem;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            Outbound Cross-Email Routing Simulator
+          </h3>
+          <span class="status-pill scored" style="font-size:0.6rem; padding:0.15rem 0.45rem;">SMTP logs terminal</span>
+        </div>
+        
+        <div class="email-log-preview-container">
+          <div class="email-tabs-row" id="email-tabs-list">
+            <!-- Populated dynamically based on selected lead's email history -->
+            <div class="email-tab active">No Emails Logged</div>
+          </div>
+          <div id="email-preview-pane-content">
+            <div class="email-meta-pane">
+              <div class="email-meta-line"><strong>From:</strong> arkooprebuildai@gmail.com</div>
+              <div class="email-meta-line"><strong>To:</strong> newleadnotification001@gmail.com</div>
+              <div class="email-meta-line"><strong>Subject:</strong> Select a lead to view email telemetry logs</div>
+            </div>
+            <div class="email-body-preview" style="background:#f8fafc; color:#64748b; font-style:italic;">
+              No lead selected. Trigger webhooks or select an active lead from the pipeline grid to trace SMTP email routing histories.
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="app-footer">
+      <p>© 2026 Arkoo Pre-Build Pvt. Ltd. | Developed by Principal Solutions Architect.</p>
+    </footer>
+  </div>
+
+  <!-- ============================================================
+   * PROSPECT-FACING DETAILED INPUT FORM MODAL (Phase 2 Simulation)
+   * ============================================================ -->
+  <div class="drawer-overlay" id="prospect-form-overlay">
+    <div class="drawer-panel" id="prospect-form-drawer" style="width: 550px; right: -550px;">
+      <div class="drawer-header">
+        <h3 class="drawer-title" style="color:var(--color-amber);">Arkoo Technical Input Form</h3>
+        <button class="close-btn" id="btn-close-prospect-form">✕</button>
+      </div>
+      
+      <div style="background:rgba(245, 158, 11, 0.08); padding:0.75rem; border:1px solid rgba(245, 158, 11, 0.2); border-radius:6px; font-size:0.75rem; color:#fbbf24; margin-top:-0.5rem;">
+        <strong>Prospect Mode:</strong> You are filling out the structural layout specifications for <strong id="prospect-form-lead-name">...</strong>. Submitting this form runs the 11-parameter algorithm.
+      </div>
+
+      <div class="form-scroll-pane">
+        <form id="prospect-technical-form">
+          <input type="hidden" id="prospect-form-lead-id" value="">
+          
+          <!-- Timeline -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">1. Completion Timeline</label>
+            <select name="timeline" class="form-input-industrial" required>
+              <option value="3">0 - 3 Months (Immediate Production)</option>
+              <option value="2">3 - 9 Months (Mid-term Planning)</option>
+              <option value="1">9+ Months or Unknown (Flexible/Speculative)</option>
+            </select>
+          </div>
+
+          <!-- Budget -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">2. Budget Status</label>
+            <select name="budget" class="form-input-industrial" required>
+              <option value="3">Sanctioned & Approved (Ready for Deployment)</option>
+              <option value="2">Ongoing Discussions / Pending Final Sanction</option>
+              <option value="1">Unallocated or Unknown (Initial Benchmarking)</option>
+            </select>
+          </div>
+
+          <!-- Decision Maker -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">3. Buyer Decision-Maker Level</label>
+            <select name="decisionMaker" class="form-input-industrial" required>
+              <option value="3">Executive Level (CMD / MD / Director / Plant Head)</option>
+              <option value="2">Management Level (Project Manager / Procurement Head)</option>
+              <option value="1">Technical Staff (Junior Exec / Procurement Agent / Unknown)</option>
+            </select>
+          </div>
+
+          <!-- Land Status -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">4. Site / Plot Status</label>
+            <select name="landStatus" class="form-input-industrial" required>
+              <option value="3">Acquired & Geotechnical Soil Study Completed</option>
+              <option value="2">Under Negotiation / Lease Agreement Ongoing</option>
+              <option value="1">No site identified (Awaiting regional allocation)</option>
+            </select>
+          </div>
+
+          <!-- Inquiry Stage -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">5. Technical Inquiry Stage</label>
+            <select name="inquiryStage" class="form-input-industrial" required>
+              <option value="3">Formal RFQ / Complete BOQ submitted for pricing</option>
+              <option value="2">General Feasibility Request / Brochure & Catalog</option>
+              <option value="1">Speculative Benchmarking / Preliminary Estimates</option>
+            </select>
+          </div>
+
+          <!-- Project Type / Size -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">6. Project Type & Size</label>
+            <select name="projectType" class="form-input-industrial" required>
+              <option value="3">Heavy Industrial / Warehouse (>2,000 sqm or >₹50L)</option>
+              <option value="2">Commercial Complex / Mid-size sector target</option>
+              <option value="1">Small scale / Residential / Out of Scope Archetypes</option>
+            </select>
+          </div>
+
+          <!-- Vendor Shortlist -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">7. Vendor Shortlist Status</label>
+            <select name="vendorShortlist" class="form-input-industrial" required>
+              <option value="3">Final Evaluation: Downselected to top 2-3 bidders</option>
+              <option value="2">Broad Evaluation: Multi-bid exploration (4-6 competitors)</option>
+              <option value="1">Early stage: No official tender or competitive listing</option>
+            </select>
+          </div>
+
+          <!-- Responsiveness -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">8. Prospect Responsiveness</label>
+            <select name="responsiveness" class="form-input-industrial" required>
+              <option value="3">Immediate: Replies within hours / Highly collaborative</option>
+              <option value="2">Moderate: Replies within days / Intermittent outreach</option>
+              <option value="1">Unresponsive: No contact 30+ days / Hard to reach</option>
+            </select>
+          </div>
+
+          <!-- Urgency Driver -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">9. Urgency Driver</label>
+            <select name="urgencyDriver" class="form-input-industrial" required>
+              <option value="3">Regulatory deadline / Government Subsidy Penalty</option>
+              <option value="2">Business goal expansion / Market supply capture</option>
+              <option value="1">Speculative exploration / Flexible company benchmark</option>
+            </select>
+          </div>
+
+          <!-- Relationship -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">10. Trust & Relationship Status</label>
+            <select name="relationship" class="form-input-industrial" required>
+              <option value="3">Repeat Client / Direct Trusted Referral from partner</option>
+              <option value="2">Indirect Connection / Network Referral / Associate</option>
+              <option value="1">Cold web search acquisition / Digital advertising lead</option>
+            </select>
+          </div>
+
+          <!-- Geography -->
+          <div class="form-group-industrial">
+            <label class="form-label-industrial">11. Geography & Logistics</label>
+            <select name="geography" class="form-input-industrial" required>
+              <option value="3">Active Core Industrial Hub (Pan-India primary zones)</option>
+              <option value="2">Feasible nearby state / Connected highway zone</option>
+              <option value="1">Outside current structural delivery zone / Remote peaks</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-industrial primary" style="width: 100%; padding: 0.75rem; margin-top: 1rem;">
+            Submit Technical Form & Qualify Lead
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

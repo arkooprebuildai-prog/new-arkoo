@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ARKOO-1781547246079",
+    "fullName": "Pranav Ingale",
+    "leadSource": "Landing Page",
+    "contactInfo": {
+      "phone": "9423205577",
+      "email": "itspranavingale@gmail.com"
+    },
+    "message": "Project Type: PEB Structure\nLocation: Pune chakan\nArea: 3500 Sq. Ft.\nBudget: 30 - 50 Lakhs\nTimeline: 3 - 6 Months",
+    "projectType": "PEB Structure",
+    "projectLocation": "Pune chakan",
+    "projectAreaSqft": 3500,
+    "estimatedBudget": "30 - 50 Lakhs",
+    "aiScore": 40,
+    "aiCategory": "WARM",
+    "status": "Form Filled",
+    "formSubmitted": true,
+    "qualification": {
+      "totalScore": 40,
+      "category": "WARM",
+      "badge": "🌡️ WARM",
+      "strengths": [],
+      "risks": [],
+      "dataNeeded": [],
+      "recommendedActions": [
+        "Fallback static calculation used."
+      ],
+      "evaluatedAt": "2026-06-15T18:14:06.080Z"
+    },
+    "timestamp": "2026-06-15T18:14:06.080Z",
+    "rawPayload": {
+      "fullName": "Pranav Ingale",
+      "phone": "9423205577",
+      "email": "itspranavingale@gmail.com",
+      "leadSource": "Landing Page",
+      "source": "Landing Page",
+      "projectType": "PEB Structure",
+      "projectLocation": "Pune chakan",
+      "projectAreaSqft": 3500,
+      "estimatedBudget": "30 - 50 Lakhs",
+      "completionTimeline": "3 - 6 Months",
+      "requirements": "Project Type: PEB Structure\nLocation: Pune chakan\nArea: 3500 Sq. Ft.\nBudget: 30 - 50 Lakhs\nTimeline: 3 - 6 Months",
+      "project": {
+        "type": "PEB Structure",
+        "location": "Pune chakan",
+        "area": 3500,
+        "budget": "30 - 50 Lakhs",
+        "completionTime": "3 - 6 Months"
+      }
+    }
+  }
+]
