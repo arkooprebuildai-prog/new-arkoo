@@ -49,5 +49,99 @@
         "completionTime": "3 - 6 Months"
       }
     }
+  },
+  {
+    "id": "ARKOO-1781690115566",
+    "fullName": "Pranav Ingale",
+    "leadSource": "Website",
+    "contactInfo": {
+      "phone": "9423205662",
+      "email": "itspranavingale@gmail.com"
+    },
+    "message": "Project Type: Warehouse/Logistics Park\nLocation: Pune Hadapsar\nArea: 1500 Sq. Ft.\nBudget: 10 Lakhs - 15 Lakhs\nTimeline: 3-6 Months",
+    "projectType": "Warehouse/Logistics Park",
+    "projectLocation": "Pune Hadapsar",
+    "projectAreaSqft": 1500,
+    "estimatedBudget": "10 Lakhs - 15 Lakhs",
+    "aiScore": 0,
+    "aiCategory": "PENDING",
+    "status": "HOT LEAD (Awaiting Inputs)",
+    "formSubmitted": false,
+    "qualification": null,
+    "timestamp": "2026-06-17T09:55:15.566Z",
+    "rawPayload": {
+      "contact": {
+        "name": "Pranav Ingale",
+        "phone": "9423205662",
+        "email": "itspranavingale@gmail.com"
+      },
+      "project": {
+        "location": "Pune Hadapsar",
+        "type": "Warehouse/Logistics Park",
+        "area": 1500,
+        "budget": "10 Lakhs - 15 Lakhs",
+        "completionTime": "3-6 Months"
+      },
+      "name": "Pranav Ingale",
+      "phone": "9423205662",
+      "email": "itspranavingale@gmail.com",
+      "projectLocation": "Pune Hadapsar",
+      "projectType": "Warehouse/Logistics Park",
+      "projectAreaSqft": 1500,
+      "estimatedBudget": "10 Lakhs - 15 Lakhs",
+      "completionTimeline": "3-6 Months",
+      "requirements": "Project Type: Warehouse/Logistics Park\nLocation: Pune Hadapsar\nArea: 1500 Sq. Ft.\nBudget: 10 Lakhs - 15 Lakhs\nTimeline: 3-6 Months"
+    }
+  },
+  {
+    "id": "ARKOO-1781690269534",
+    "fullName": "shubham kumar",
+    "leadSource": "Landing Page",
+    "contactInfo": {
+      "phone": "3355667799",
+      "email": "pranavmarketer6@gmail.com"
+    },
+    "message": "Project Type: PEB Warehouse\nLocation: pune\nArea: 23000 Sq. Ft.\nBudget: 30 - 50 Lakhs\nTimeline: 3 - 6 Months",
+    "projectType": "PEB Warehouse",
+    "projectLocation": "pune",
+    "projectAreaSqft": 23000,
+    "estimatedBudget": "30 - 50 Lakhs",
+    "aiScore": 40,
+    "aiCategory": "WARM",
+    "status": "Form Filled",
+    "formSubmitted": true,
+    "qualification": {
+      "totalScore": 40,
+      "category": "WARM",
+      "badge": "🌡️ WARM",
+      "strengths": [],
+      "risks": [],
+      "dataNeeded": [],
+      "recommendedActions": [
+        "Fallback static calculation used."
+      ],
+      "evaluatedAt": "2026-06-17T09:57:49.534Z"
+    },
+    "timestamp": "2026-06-17T09:57:49.534Z",
+    "rawPayload": {
+      "fullName": "shubham kumar",
+      "phone": "3355667799",
+      "email": "pranavmarketer6@gmail.com",
+      "leadSource": "Landing Page",
+      "source": "Landing Page",
+      "projectType": "PEB Warehouse",
+      "projectLocation": "pune",
+      "projectAreaSqft": 23000,
+      "estimatedBudget": "30 - 50 Lakhs",
+      "completionTimeline": "3 - 6 Months",
+      "requirements": "Project Type: PEB Warehouse\nLocation: pune\nArea: 23000 Sq. Ft.\nBudget: 30 - 50 Lakhs\nTimeline: 3 - 6 Months",
+      "project": {
+        "type": "PEB Warehouse",
+        "location": "pune",
+        "area": 23000,
+        "budget": "30 - 50 Lakhs",
+        "completionTime": "3 - 6 Months"
+      }
+    }
   }
 ]

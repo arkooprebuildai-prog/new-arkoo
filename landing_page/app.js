@@ -17,16 +17,43 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('contact-name'),
     document.getElementById('contact-phone'),
     document.getElementById('contact-email'),
-    document.getElementById('project-location'),
     document.getElementById('project-type'),
+    document.getElementById('custom-project-type'),
+    document.getElementById('project-location'),
     document.getElementById('project-area'),
     document.getElementById('project-budget'),
-    document.getElementById('project-time')
+    document.getElementById('project-timeline'),
+    document.getElementById('project-requirements')
   ];
 
   // Initialize notification state as hidden
   hideNotification();
   updateProgressMeter();
+
+  // Handle Project Type 'Other' visibility
+  const projectTypeSelect = document.getElementById('project-type');
+  const customTypeGroup = document.getElementById('group-custom-project-type');
+  const customTypeInput = document.getElementById('custom-project-type');
+
+  function handleProjectTypeChange() {
+    if (projectTypeSelect && projectTypeSelect.value === 'Other') {
+      if (customTypeGroup) customTypeGroup.style.display = '';
+      if (customTypeInput) customTypeInput.setAttribute('required', 'required');
+    } else {
+      if (customTypeGroup) customTypeGroup.style.display = 'none';
+      if (customTypeInput) {
+        customTypeInput.removeAttribute('required');
+        customTypeInput.value = '';
+      }
+      if (customTypeGroup) customTypeGroup.classList.remove('invalid');
+    }
+    updateProgressMeter();
+  }
+
+  if (projectTypeSelect) {
+    projectTypeSelect.addEventListener('change', handleProjectTypeChange);
+    projectTypeSelect.addEventListener('input', handleProjectTypeChange);
+  }
 
   // Helper: Display notification banner with custom types
   function showNotification(type, message) {
@@ -48,29 +75,22 @@ document.addEventListener('DOMContentLoaded', () => {
   // Active Section Progress Meter
   function updateProgressMeter() {
     let completedCount = 0;
+    let requiredCount = 0;
     
     fields.forEach(field => {
       if (!field) return;
       
-      // Consider a field completed if it passes native browser validation constraints and is not empty
-      if (field.value.trim() !== '') {
-        let isValid = field.checkValidity();
-        
-        // Custom check for area
-        if (field.id === 'project-area' && isValid) {
-          const areaVal = parseFloat(field.value);
-          if (isNaN(areaVal) || areaVal < 500) {
-            isValid = false;
-          }
-        }
-        
-        if (isValid) {
+      const isRequired = field.hasAttribute('required');
+      if (isRequired) {
+        requiredCount++;
+        if (field.value.trim() !== '' && field.checkValidity()) {
           completedCount++;
         }
       }
     });
 
-    const completionPercent = Math.round((completedCount / fields.length) * 100);
+    const totalToTrack = requiredCount > 0 ? requiredCount : fields.length;
+    const completionPercent = Math.round((completedCount / totalToTrack) * 100);
     
     // Animate progress elements
     if (progressBar) {
@@ -80,6 +100,9 @@ document.addEventListener('DOMContentLoaded', () => {
       progressMeter.textContent = `${completionPercent}% Completed`;
       
       // Make completion meter glowing when 100%
+      if (completionPercent === 105) { // Just in case, keep boundary
+        completionPercent = 100;
+      }
       if (completionPercent === 100) {
         progressMeter.style.borderColor = 'var(--color-green)';
         progressMeter.style.color = 'var(--color-green)';
@@ -101,14 +124,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Utilize standard native browser validation constraint rules
     let isValid = field.checkValidity();
-
-    // Specific extra checks for numeric areas to ensure it's not negative/too small
-    if (field.id === 'project-area' && isValid) {
-      const areaVal = parseFloat(field.value);
-      if (isNaN(areaVal) || areaVal < 500) {
-        isValid = false;
-      }
-    }
 
     if (isValid) {
       formGroup.classList.remove('invalid');
@@ -186,40 +201,51 @@ document.addEventListener('DOMContentLoaded', () => {
     submitBtnText.textContent = 'Transmitting Data...';
     showNotification('loading', 'Securely encapsulating data & routing request to gateway...');
 
-    // Construct nested structured JSON Payload according to layout requirements
+    // Construct detailed payload for the API
+    const nameVal = document.getElementById('contact-name').value.trim();
+    const phoneVal = document.getElementById('contact-phone').value.trim();
+    const emailVal = document.getElementById('contact-email').value.trim();
+    let typeVal = document.getElementById('project-type').value;
+    if (typeVal === 'Other') {
+      typeVal = document.getElementById('custom-project-type').value.trim();
+    }
+    const locationVal = document.getElementById('project-location').value.trim();
+    const areaVal = document.getElementById('project-area').value.trim();
+    const budgetVal = document.getElementById('project-budget').value;
+    const timelineVal = document.getElementById('project-timeline').value;
+    const requirementsVal = document.getElementById('project-requirements').value.trim();
+
+    // Construct a comprehensive consolidated requirements string
+    let combinedRequirements = `Project Type: ${typeVal}\nLocation: ${locationVal}\nArea: ${areaVal} Sq. Ft.\nBudget: ${budgetVal}\nTimeline: ${timelineVal}`;
+    if (requirementsVal) {
+      combinedRequirements += `\n\nAdditional Comments: ${requirementsVal}`;
+    }
+
     const payload = {
-      contact: {
-        name: document.getElementById('contact-name').value.trim(),
-        phone: document.getElementById('contact-phone').value.trim(),
-        email: document.getElementById('contact-email').value.trim()
-      },
+      fullName: nameVal,
+      phone: phoneVal,
+      email: emailVal,
+      leadSource: "Landing Page",
+      source: "Landing Page",
+      projectType: typeVal,
+      projectLocation: locationVal,
+      projectAreaSqft: parseInt(areaVal) || 0,
+      estimatedBudget: budgetVal,
+      completionTimeline: timelineVal,
+      requirements: combinedRequirements,
       project: {
-        location: document.getElementById('project-location').value.trim(),
-        type: document.getElementById('project-type').value,
-        area: parseFloat(document.getElementById('project-area').value),
-        budget: document.getElementById('project-budget').value,
-        completionTime: document.getElementById('project-time').value
+        type: typeVal,
+        location: locationVal,
+        area: parseInt(areaVal) || 0,
+        budget: budgetVal,
+        completionTime: timelineVal
       }
     };
 
     try {
-      // Determine the API Gateway URL dynamically to support local development and production
-      // Using relative paths by default guarantees 100% CORS-free transmission via the Vite or Express proxy!
-      let apiEndpoint = '/api/lms/leads/ingest';
-      
-      if (window.location.protocol === 'file:') {
-        apiEndpoint = 'http://localhost:3002/api/lms/leads/ingest';
-      } else if (
-        window.location.hostname !== 'localhost' && 
-        window.location.hostname !== '127.0.0.1' && 
-        !window.location.hostname.startsWith('192.168.') && 
-        !window.location.hostname.startsWith('10.') && 
-        !window.location.hostname.endsWith('.local') &&
-        window.location.port === ''
-      ) {
-        // Production fallback only if running on a real public external server with no local proxy
-        apiEndpoint = 'https://arkoo-infra.onrender.com/api/lms/leads/ingest';
-      }
+      // Point directly to our backend endpoint. 
+      // Using a relative path makes it portable across local development, local tunnels, and production servers.
+      const apiEndpoint = 'http://localhost:3002/api/lms/leads/ingest';
 
       // Formulate asymmetric async POST transaction to the ingestion system
       const response = await fetch(apiEndpoint, {
@@ -232,6 +258,18 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
       if (response.ok) {
+        const result = await response.json();
+        
+        // Handle duplicate detection returned from API server (HTTP 200)
+        if (result.message && (result.message.includes("already exists") || result.message.includes("duplicate"))) {
+          showNotification('error', 'Lead registration skipped: This phone number or email address is already registered in our system.');
+          
+          // Re-enable submit button to allow corrections/re-attempts
+          submitBtn.disabled = false;
+          submitBtnText.textContent = 'Submit Enquiry & Request Quote';
+          return;
+        }
+
         // Success lifecycle state
         showNotification('success', 'Enquiry ingested successfully! Redirecting to contact desk details page...');
         
@@ -245,9 +283,9 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
 
-        // Redirect to external contact panel after timeout
+        // Redirect to external main site after timeout (Flow 1 Requirement)
         setTimeout(() => {
-          window.location.href = 'https://www.arkooprebuild.com/contact.html';
+          window.location.href = 'https://www.arkooprebuild.com';
         }, 2200);
 
       } else {

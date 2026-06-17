@@ -39,6 +39,7 @@ packages:
   - lib/*
   - lib/integrations/*
   - scripts
+  - landing_page
 
 catalog:
   '@replit/vite-plugin-cartographer': ^0.5.1
@@ -81,6 +82,6 @@ overrides:
   esbuild: "0.27.3"
 
 allowBuilds:
-  '@google/genai': set this to true or false
+  '@google/genai': true
   esbuild: true
-  protobufjs: set this to true or false
+  protobufjs: true
